@@ -1,0 +1,17 @@
+/vendor
+/node_modules
+/build
+composer.lock
+.ai/
+dev/
+.gaterc.json
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.phpunit.result.cache
+.phpunit.cache/
+.pest/
+playwright-report/
+test-results/
+*.log
+.DS_Store

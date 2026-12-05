@@ -1,0 +1,17 @@
+import type { CmsEditorProps, CmsSeoPreview, CmsShellProps } from '../../types';
+type __VLS_Props = {
+    page: Record<string, unknown>;
+    pageTitle: string;
+    pageUriPath: string;
+    pageStatus: string;
+    seoPreview: CmsSeoPreview | null;
+    contentAuthorized: boolean;
+    editor: CmsEditorProps | null;
+    backUrl: string;
+    shell: CmsShellProps;
+    title: string;
+    robots: string;
+};
+declare const __VLS_export: import("vue").DefineComponent<__VLS_Props, {}, {}, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {}, string, import("vue").PublicProps, Readonly<__VLS_Props> & Readonly<{}>, {}, {}, {}, {}, string, import("vue").ComponentProvideOptions, false, {}, any>;
+declare const _default: typeof __VLS_export;
+export default _default;

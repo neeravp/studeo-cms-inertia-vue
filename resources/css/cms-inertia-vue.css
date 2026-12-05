@@ -1,0 +1,69 @@
+/* Shared admin shell and timeline widget styling for studeo/cms-inertia-vue. */
+@layer components {
+    :root {
+        --cms-surface: var(--studeo-color-surface);
+        --cms-surface-subtle: var(--studeo-color-field);
+        --cms-border: var(--studeo-color-border);
+        --cms-text: var(--studeo-color-text);
+        --cms-muted: var(--studeo-color-text-muted);
+        --cms-accent: var(--studeo-color-accent);
+        --cms-accent-foreground: var(--studeo-color-accent-foreground);
+        --cms-critical: var(--studeo-color-warning);
+        --cms-bar: var(--studeo-color-accent);
+        --cms-radius-control: var(--studeo-radius-control);
+        --cms-radius-container: var(--studeo-radius-container);
+    }
+
+    .studeo-cms-shell {
+        color: var(--cms-text);
+        background-color: var(--studeo-color-background);
+        min-height: 100vh;
+    }
+
+    .studeo-cms-timeline {
+        border: 1px solid var(--cms-border);
+        border-radius: var(--cms-radius-container);
+        background-color: var(--cms-surface);
+        color: var(--cms-text);
+        overflow: hidden;
+    }
+
+    .studeo-cms-timeline-header {
+        padding: 1rem 1.25rem;
+        border-bottom: 1px solid var(--cms-border);
+    }
+
+    .studeo-cms-timeline-grid {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .studeo-cms-timeline-grid th,
+    .studeo-cms-timeline-grid td {
+        padding: 0.75rem 1rem;
+        border-bottom: 1px solid var(--cms-border);
+        text-align: left;
+    }
+
+    .studeo-cms-timeline-track {
+        position: relative;
+        height: 1.5rem;
+        border-radius: var(--cms-radius-control);
+        background-color: var(--cms-surface-subtle);
+        overflow: hidden;
+    }
+
+    .studeo-cms-timeline-bar {
+        position: absolute;
+        top: 0.25rem;
+        bottom: 0.25rem;
+        inset-inline-start: var(--start, 0%);
+        width: var(--length, 0%);
+        border-radius: var(--cms-radius-control);
+        background-color: var(--cms-bar);
+    }
+
+    .studeo-cms-timeline-bar[data-cms-timeline-emphasis="critical"] {
+        background-color: var(--cms-critical);
+    }
+}

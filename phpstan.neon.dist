@@ -1,0 +1,16 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 8
+    paths:
+        - Console
+        - Gallery
+        - Http
+        - Install
+        - Support
+        - CmsInertiaVueServiceProvider.php
+        - config
+        - routes
+        - tests
+    treatPhpDocTypesAsCertain: false
