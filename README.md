@@ -14,7 +14,7 @@ Inertia.js + Vue 3 administration workspace and `'timeline'` widget frontend for
 
 ## Status
 
-Published for the maintainer's own use and offered as-is under the MIT license. The version line is `0.x`: a minor release may break, so pin `^0.1`. Issues and pull requests may go unanswered; forks are welcome. Security reports go through the private reporting route in [SECURITY.md](SECURITY.md).
+Published for the maintainer's own use and offered as-is under the MIT license. The version line is `0.x`: a minor release may break, so pin `^0.2`. Issues and pull requests may go unanswered; forks are welcome. Security reports go through the private reporting route in [SECURITY.md](SECURITY.md).
 
 ## Overview
 
@@ -30,7 +30,7 @@ Published for the maintainer's own use and offered as-is under the MIT license. 
 1. Require `studeo/cms` and `studeo/cms-inertia-vue` via Composer (mutually exclusive with `studeo/cms-livewire`):
 
 ```bash
-composer require studeo/cms-inertia-vue:^0.1
+composer require studeo/cms-inertia-vue:^0.2
 ```
 
 2. Publish configuration if needed:

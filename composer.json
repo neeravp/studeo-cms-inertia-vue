@@ -12,8 +12,8 @@
         "illuminate/support": "^13.0",
         "illuminate/view": "^13.0",
         "inertiajs/inertia-laravel": "^2.0",
-        "studeo/cms": "^0.1",
-        "studeo/content-inertia-vue": "^0.1",
+        "studeo/cms": "^0.2",
+        "studeo/content-inertia-vue": "^0.2",
         "studeo/vue-ui": "^0.1"
     },
     "require-dev": {
